@@ -1,0 +1,23 @@
+{
+  "RemediationConfigurations": [
+    {
+      "ConfigRuleName": "p08-test-bucket-versioning",
+      "TargetType": "SSM_DOCUMENT",
+      "TargetId": "AWS-ConfigureS3BucketVersioning",
+      "Automatic": true,
+      "MaximumAutomaticAttempts": 2,
+      "RetryAttemptSeconds": 300,
+      "Parameters": {
+        "BucketName": {
+          "ResourceValue": {"Value": "RESOURCE_ID"}
+        },
+        "VersioningState": {
+          "StaticValue": {"Values": ["Enabled"]}
+        },
+        "AutomationAssumeRole": {
+          "StaticValue": {"Values": ["arn:aws:iam::000000000000:role/P08-TestBucketRemediation"]}
+        }
+      }
+    }
+  ]
+}

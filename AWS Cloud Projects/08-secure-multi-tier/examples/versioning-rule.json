@@ -1,0 +1,12 @@
+{
+  "ConfigRuleName": "p08-test-bucket-versioning",
+  "Description": "Check versioning only on the disposable project remediation target.",
+  "Scope": {
+    "ComplianceResourceTypes": ["AWS::S3::Bucket"],
+    "ComplianceResourceId": "replace-with-the-p08-test-bucket-name"
+  },
+  "Source": {
+    "Owner": "AWS",
+    "SourceIdentifier": "S3_BUCKET_VERSIONING_ENABLED"
+  }
+}

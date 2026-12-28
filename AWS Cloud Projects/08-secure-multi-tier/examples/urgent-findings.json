@@ -1,0 +1,12 @@
+{
+  "source": ["aws.securityhub"],
+  "detail-type": ["Security Hub Findings - Imported"],
+  "detail": {
+    "findings": {
+      "ProductArn": ["arn:aws:securityhub:us-east-1::product/aws/guardduty"],
+      "RecordState": ["ACTIVE"],
+      "Workflow": {"Status": ["NEW"]},
+      "Severity": {"Label": ["HIGH", "CRITICAL"]}
+    }
+  }
+}
